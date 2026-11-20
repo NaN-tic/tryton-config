@@ -237,3 +237,6 @@ tinycss2>=1.2
 
 # account_reports
 fpdf2
+
+# office
+mmdr
