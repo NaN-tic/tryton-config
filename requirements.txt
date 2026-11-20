@@ -191,6 +191,7 @@ google-cloud-translate
 googleapis-common-protos
 
 phonenumbers
+pydub
 
 # Required by voyager and html_report
 git+https://github.com/NaN-tic/dominate
@@ -239,5 +240,5 @@ tinycss2>=1.2
 # account_reports
 fpdf2
 
-# yeastar
-pydub
+# office
+mmdr
