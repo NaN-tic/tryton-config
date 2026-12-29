@@ -242,3 +242,4 @@ fpdf2
 
 # office
 mmdr
+plotly
